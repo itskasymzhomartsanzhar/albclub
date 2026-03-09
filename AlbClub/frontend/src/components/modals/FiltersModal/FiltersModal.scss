@@ -1,0 +1,62 @@
+@use '../BaseModal/BaseModal.scss';
+
+.filters-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 16px;
+    color: #111827;
+    background: #f9fafb;
+    transition: all 0.2s;
+
+    &:focus {
+      outline: none;
+      border-color: #01aefa;
+      background: white;
+    }
+
+    &::placeholder {
+      color: #9ca3af;
+    }
+
+    &--small {
+      width: auto;
+      flex: 1;
+    }
+  }
+
+  &__range {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__separator {
+    color: #6b7280;
+    font-weight: 500;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+  }
+}

@@ -1,0 +1,253 @@
+.settings-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f9fafb;
+  padding-bottom: 80px;
+
+  &__header {
+    width: 100%;
+    background: linear-gradient(135deg, #3b82f6 0%, #01aefa 50%, #06b6d4 100%);
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  &__back {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+  }
+
+  &__container {
+    padding: 0;
+  }
+
+  &__actions {
+    margin-top: 24px;
+    padding: 0 16px;
+  }
+}
+
+.settings-tabs {
+  display: flex;
+  gap: 8px;
+  
+  margin: 24px 0;
+  overflow-x: auto;
+  padding: 0 16px 4px 16px;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &__item {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+
+    &:hover {
+      border-color: #01aefa;
+    }
+
+    &--active {
+      background: linear-gradient(135deg, #01aefa 0%, #06b6d4 100%);
+      color: white;
+      border-color: transparent;
+    }
+
+    svg {
+      flex-shrink: 0;
+    }
+  }
+}
+
+.settings-section {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6;
+  margin: 0 16px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 16px;
+    color: #111827;
+    background: #f9fafb;
+    transition: all 0.2s;
+
+    &:focus {
+      outline: none;
+      border-color: #01aefa;
+      background: white;
+    }
+
+    &::placeholder {
+      color: #9ca3af;
+    }
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #01aefa;
+    font-size: 14px;
+    font-weight: 600;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px 0;
+    align-self: flex-start;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.settings-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__icon {
+    color: #01aefa;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 4px;
+  }
+
+  &__description {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.4;
+  }
+}
+
+.settings-toggle {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 28px;
+  flex-shrink: 0;
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+
+    &:checked + .settings-toggle__slider {
+      background: linear-gradient(135deg, #01aefa 0%, #06b6d4 100%);
+
+      &::before {
+        transform: translateX(20px);
+      }
+    }
+  }
+
+  &__slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #e5e7eb;
+    transition: 0.3s;
+    border-radius: 28px;
+
+    &::before {
+      position: absolute;
+      content: '';
+      height: 20px;
+      width: 20px;
+      left: 4px;
+      bottom: 4px;
+      background: white;
+      transition: 0.3s;
+      border-radius: 50%;
+    }
+  }
+}

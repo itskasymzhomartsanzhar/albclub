@@ -1,0 +1,60 @@
+.matches-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.matches-modal__empty {
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+  padding: 16px 0;
+}
+
+.matches-modal__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #f3f4f6;
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: white;
+  cursor: pointer;
+}
+
+.matches-modal__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  overflow: hidden;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.matches-modal__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.matches-modal__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.matches-modal__name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.matches-modal__meta {
+  font-size: 13px;
+  color: #6b7280;
+}

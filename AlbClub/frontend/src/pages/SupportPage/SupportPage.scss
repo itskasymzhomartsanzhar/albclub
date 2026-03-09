@@ -1,0 +1,122 @@
+.support-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f9fafb;
+  padding-bottom: 80px;
+
+  &__header {
+    width: 100%;
+    background: white;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+
+  &__back {
+    background: none;
+    border: none;
+    color: #111827;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111827;
+  }
+
+  &__container {
+    padding: 16px;
+  }
+}
+
+.support-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.support-option {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  border: none;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  width: 100%;
+
+  &:active {
+    transform: scale(0.98);
+  }
+
+  &__content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    &--blue {
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      color: white;
+    }
+
+    &--purple {
+      background: linear-gradient(135deg, #a855f7 0%, #9333ea 100%);
+      color: white;
+    }
+
+    &--red {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      color: white;
+    }
+
+    &--green {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: white;
+    }
+  }
+
+  &__text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+  }
+
+  &__subtitle {
+    font-size: 14px;
+    color: #6b7280;
+  }
+
+  &__arrow {
+    color: #9ca3af;
+    flex-shrink: 0;
+  }
+}

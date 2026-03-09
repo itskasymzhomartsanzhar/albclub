@@ -1,0 +1,138 @@
+.my-profile-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f9fafb;
+  padding-bottom: 80px;
+
+  &__header {
+    width: 100%;
+    background: linear-gradient(135deg, #3b82f6 0%, #01aefa 50%, #06b6d4 100%);
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  &__header-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+  }
+
+  &__back {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+  }
+
+  &__edit {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s;
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+
+  &__content {
+    padding: 16px;
+  }
+}
+
+.my-profile-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6;
+
+  &__photo {
+    width: 100%;
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, rgba(1, 174, 250, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 120px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  &__content {
+    padding: 20px;
+  }
+
+  &__name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111827;
+    margin-bottom: 4px;
+  }
+
+  &__location {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 16px;
+  }
+
+  &__bio {
+    font-size: 15px;
+    color: #374151;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  &__section {
+    margin-bottom: 20px;
+  }
+
+  &__label {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 4px;
+  }
+
+  &__value {
+    font-size: 16px;
+    color: #111827;
+    font-weight: 500;
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__tag {
+    background: linear-gradient(135deg, rgba(1, 174, 250, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+    color: #01aefa;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+}

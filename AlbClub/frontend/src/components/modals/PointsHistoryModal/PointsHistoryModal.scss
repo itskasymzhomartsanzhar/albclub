@@ -1,0 +1,87 @@
+@use '../BaseModal/BaseModal.scss';
+
+.points-history-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__balance {
+    background: linear-gradient(135deg, rgba(1, 174, 250, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+  }
+
+  &__balance-label {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 8px;
+  }
+
+  &__balance-value {
+    font-size: 48px;
+    font-weight: bold;
+    color: #01aefa;
+    margin-bottom: 4px;
+  }
+
+  &__balance-text {
+    font-size: 16px;
+    color: #374151;
+  }
+
+  &__section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.history-item {
+  background: white;
+  border: 1px solid #f3f4f6;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+
+  &__info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__description {
+    font-size: 15px;
+    font-weight: 500;
+    color: #111827;
+  }
+
+  &__date {
+    font-size: 13px;
+    color: #9ca3af;
+  }
+
+  &__points {
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+
+    &--positive {
+      color: #10b981;
+    }
+
+    &--negative {
+      color: #ef4444;
+    }
+  }
+}

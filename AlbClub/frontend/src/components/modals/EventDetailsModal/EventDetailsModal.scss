@@ -1,0 +1,43 @@
+@use '../BaseModal/BaseModal.scss';
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__icon {
+    background: linear-gradient(135deg, rgba(1, 174, 250, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: 12px;
+
+    svg {
+      color: #01aefa;
+      flex-shrink: 0;
+    }
+
+    span {
+      font-size: 15px;
+      color: #374151;
+      flex: 1;
+    }
+  }
+}

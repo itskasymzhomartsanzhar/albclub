@@ -1,0 +1,27 @@
+.badge {
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+
+  &--green {
+    background: #dcfce7;
+    color: #16a34a;
+  }
+
+  &--purple {
+    background: #f3e8ff;
+    color: #9333ea;
+  }
+
+  &--gray {
+    background: #f3f4f6;
+    color: #4b5563;
+  }
+
+  &--online {
+    background: rgba(1, 174, 250, 0.1);
+    color: #01aefa;
+  }
+}

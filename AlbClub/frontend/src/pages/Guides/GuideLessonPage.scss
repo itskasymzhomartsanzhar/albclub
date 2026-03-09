@@ -1,0 +1,95 @@
+.guide-lesson-page {
+  background: #ffffff;
+  min-height: 100vh;
+
+  &__container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 16px 24px;
+  }
+
+  &__back {
+    display: inline-flex;
+    align-items: center;
+    border: none;
+    background: transparent;
+    color: #111827;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px 10px;
+    margin-left: -6px;
+  }
+
+  &__header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #ffffff;
+    border-bottom: 1px solid #f3f4f6;
+    padding: 14px 16px;
+    margin: 0 -16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      color: #111827;
+    }
+  }
+
+  &__meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #6b7280;
+    font-size: 13px;
+  }
+
+  &__content {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 18px;
+    border: 1px solid #f3f4f6;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    color: #111827;
+    line-height: 1.6;
+    font-size: 15px;
+
+    h2, h3, h4 {
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #374151;
+    }
+
+    ul, ol {
+      padding-left: 18px;
+      margin: 0 0 12px;
+    }
+
+    blockquote {
+      margin: 12px 0;
+      padding: 12px 14px;
+      border-left: 3px solid #01aefa;
+      background: #f0f9ff;
+      border-radius: 10px;
+    }
+
+    a {
+      color: #01aefa;
+      text-decoration: underline;
+    }
+  }
+
+  &__actions {
+    margin-top: 16px;
+    display: flex;
+    justify-content: flex-start;
+  }
+}
